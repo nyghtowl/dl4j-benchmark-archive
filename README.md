@@ -1,3 +1,10 @@
+> **📦 Archive copy — for reference.** This is a preserved copy of the original
+> `deeplearning4j/dl4j-benchmark` repository (23 ★ / 12 forks as of Aug 2018,
+> per the Internet Archive), deleted from GitHub during the ~2019 monorepo
+> consolidation. No original issues or PRs have survived the change in
+> ownership. Recovered from the KonduitAI mirror; read-only, not maintained.
+
+---
 # THIS REPO HAS BEEN ARCHIVED - USE BENCHMARKS IN https://github.com/KonduitAI/dl4j-dev-tools
 
 # Deeplearning4j Benchmarks
